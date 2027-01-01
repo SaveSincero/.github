@@ -4,8 +4,21 @@ Traduzo jogos para português do Brasil e conto a história deles no [YouTube](h
 
 | Jogo | Onde jogar | O que está em português | Vídeo |
 |---|---|---|---|
+| **[L.A. Rush](https://github.com/SaveSincero/la-rush-traducao-ptbr)** | PS2 | Menus, objetivos e legendas | — |
 | **[Jak II](https://github.com/SaveSincero/jak2-traducao-ptbr)** | PS2 e PC (OpenGOAL) | Menus, missões e legendas | [Por que Jak II mudou TANTO?](https://www.youtube.com/watch?v=O5q3mIZZ29I) |
 | **[Sleeping Dogs: Definitive Edition](https://github.com/SaveSincero/sleeping-dogs-traducao-ptbr)** | PC (Steam) | Menus, missões, legendas e DLCs | [O jogo que se recusou a morrer](https://www.youtube.com/watch?v=1DqwtIQDSZI) |
+
+## L.A. Rush em português
+
+[![Tradução PT-BR de L.A. Rush, com o nome do jogo](imagens/la-rush-em-portugues.png)](https://github.com/SaveSincero/la-rush-traducao-ptbr)
+
+Tradução de L.A. Rush para PlayStation 2 (versão americana), com acentos em todos os textos. São dois arquivos: o Completo e um para quem joga pelas conquistas do RetroAchievements, em que alguns avisos da tela continuam em inglês.
+
+| Menu | Legendas |
+|:---:|:---:|
+| <img src="imagens/la-rush-menu-em-portugues.png" width="420" alt="Menu principal de L.A. Rush em português"> | <img src="imagens/la-rush-legendas-em-portugues.png" width="420" alt="Cena de L.A. Rush com legenda em português"> |
+
+**[Baixar a tradução de L.A. Rush](https://github.com/SaveSincero/la-rush-traducao-ptbr)**
 
 ## Jak II em português
 
@@ -33,7 +46,7 @@ Tradução de Sleeping Dogs: Definitive Edition para a versão da Steam, com tod
 
 ## Achou um erro?
 
-Abra uma *issue* na página do jogo, com uma foto da tela: [Jak II](https://github.com/SaveSincero/jak2-traducao-ptbr/issues) ou [Sleeping Dogs](https://github.com/SaveSincero/sleeping-dogs-traducao-ptbr/issues).
+Abra uma *issue* na página do jogo, com uma foto da tela: [L.A. Rush](https://github.com/SaveSincero/la-rush-traducao-ptbr/issues), [Jak II](https://github.com/SaveSincero/jak2-traducao-ptbr/issues) ou [Sleeping Dogs](https://github.com/SaveSincero/sleeping-dogs-traducao-ptbr/issues).
 
 As traduções não incluem os jogos: você precisa da sua própria cópia. São projetos de fã, sem ligação com as empresas donas dos jogos.
 
